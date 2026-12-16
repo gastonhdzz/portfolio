@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio de Gastón Hernández</title>
+<meta name="claude:search" content="Portfolio web de un analista funcional orientado a producto, con dos casos contados en gráficos: robots que siguen expedientes de pago y una app de reclamos de limpieza. Incluye un simulador del flujo del pedido y un gráfico de horas. Página verde oscuro con líneas lima y coral.">
+<meta name="description" content="Analista funcional orientado a producto. Dos casos: robots de seguimiento de expedientes y una app de reclamos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a17);--ink:light-dark(#10211d,#e9f2ee);--soft:light-dark(#4b5f59,#a9bdb6);--line:light-dark(#cfdad6,#2c423c);--pale:light-dark(#e6f5c8,#1d3a2f);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--bar:light-dark(#00463c,#b9dd84)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0}h1,h2,h3{font-weight:700;line-height:1.08;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:21px;line-height:1.2}
+.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.soft{color:var(--soft)}small{font-size:14px}a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{background:var(--green);color:#fff;padding-top:14px;padding-bottom:clamp(32px,4vw,52px)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}nav b{margin-right:auto;font-size:19px}
+nav a{color:var(--lime);text-decoration:none;padding:10px 0;min-height:44px}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 56px;align-items:end;margin-top:clamp(24px,4vw,48px)}
+.top p{font-size:18px;color:#d8e8e2}.top strong{color:#fff}
+.hero svg{display:block;width:100%;margin:12px 0 4px}
+.three{display:grid;grid-template-columns:1fr 1fr;gap:20px}.three p:last-child{text-align:right}.three b{display:block;font-size:19px;line-height:1.2}.three span{color:#d8e8e2;font-size:15px}
+@media(max-width:700px){.top{grid-template-columns:1fr}nav{gap:0 18px}nav b{width:100%;padding-top:8px}}
+</style>
+<header class="band hero"><div class="in">
+<nav aria-label="Secciones"><b>Gastón Hernández</b><a href="#robots">Robots</a><a href="#app">App</a><a href="#metodo">Cómo trabajo</a><a href="#contacto">Contacto</a></nav>
+<div class="top"><h1>Ordeno procesos y los convierto en herramientas que se usan</h1>
+<p>Soy <strong>analista funcional orientado a producto</strong>. Busco un rol de Analista Funcional o Product Owner.</p></div>
+<svg viewBox="-45 0 1040 380" role="img" aria-label="Una línea enredada que se ordena y se convierte en un flujo con pasos y una decisión">
+<polyline points="10,190 15,196 20,201 25,206 31,211 36,215 41,218 45,220 48,221 49,221 49,219 48,216 45,211 41,205 35,198 29,190 22,181 16,172 10,162 5,153 1,144 -1,136 -1,129 1,124 5,120 12,118 20,119 31,121 42,126 55,132 68,140 80,151 92,162 103,175 112,188 119,202 123,215 125,228 124,241 121,252 115,261 108,268 100,273 91,276 81,276 73,273 66,268 60,261 57,252 57,241 59,228 65,214 73,200 84,185 97,170 112,157 129,144 145,133 161,124 176,117 188,113 198,111 205,112 208,115 208,121 203,129 194,139 182,151 168,164 151,178 132,193 113,207 94,220 77,233 61,243 49,252 41,259 37,263 37,264 42,263 52,259 65,252 83,243 103,231 126,218 150,204 174,188 198,173 219,157 238,143 254,129 266,118 273,109 276,102 274,98 269,97 259,99 247,105 232,114 216,125 200,139 184,155 170,173 158,192 150,212 145,232 144,250 147,268 155,284 166,297 180,307 197,315 215,318 235,318 254,314 271,306 287,295 299,280 308,262 312,242 313,220 308,197 300,172 287,148 271,125 252,103 232,83 211,66 191,52 172,42 156,36 143,34 134,36 130,43 131,53 137,68 148,86 164,106 183,129 206,154 231,180 257,206 283,232 308,257 332,279 353,300 370,317 383,331 391,341 394,346 393,348 387,345 377,338 364,328 349,313 332,296 315,276 297,254 282,230 268,206 257,182 249,158 246,136 246,116 250,98 257,83 268,71 281,63 296,59 312,58 329,61 344,67 358,77 370,89 379,104 385,121 388,139 387,158 383,177 376,195 366,213 354,230 341,245 328,257 314,267 302,275 291,279 283,281 278,280 276,276 278,270 283,262 291,252 303,240 317,228 333,215 350,202 368,189 386,177 403,167 418,157 432,149 443,143 451,139 456,137 458,137 457,139 453,142 448,147 440,153 431,160 421,168 411,176 402,184 393,192 386,199 381,206 377,211 376,216 377,219 379,220 384,221 389,220 396,218 404,215 411,212 419,208 426,203 433,198 438,194 442,189 445,186 447,182 448,180 449,179 448,178 448,178 447,180 447,182 448,185 450,190" fill="none" stroke="#ff6f59" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="none" stroke="#e6f5c8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M450 190H520M630 190H680M790 190H850M735 245V310H575V232"/><rect x="520" y="150" width="110" height="80" rx="12"/><path d="M735 135 790 190 735 245 680 190Z"/></g>
+<rect x="850" y="140" width="140" height="100" rx="14" fill="#e6f5c8"/><path d="M892 190l20 20 38-40" fill="none" stroke="#00463c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<div class="three"><p><b>Así llega el problema</b><span>Pedidos informales, controles a mano, sin registro</span></p><p><b>Así lo entrego</b><span>Reglas, roles y un flujo que funciona</span></p></div>
+</div></header>
+
+<style>
+.case{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 56px;align-items:end}
+.tag{display:inline-block;background:var(--pale);border-radius:99px;padding:4px 14px;font-size:15px;font-weight:500;margin-bottom:14px}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);margin:40px 0;border-block:2px solid var(--ink)}
+.figs div{padding:20px 20px 20px 0}.figs div+div{padding-left:20px;border-left:1px solid var(--line)}
+.figs dt{font-size:clamp(30px,5.6vw,64px);font-weight:700;line-height:1;letter-spacing:-.03em;white-space:nowrap}.figs dd{margin-top:8px;font-size:15px;line-height:1.35;color:var(--soft)}
+.bars{display:grid;gap:18px;margin:20px 0 14px}.bars p{display:flex;justify-content:space-between;gap:16px;align-items:end;line-height:1.3}.bars p b{flex:none;white-space:nowrap;font-size:20px}
+.tr{display:flex;height:40px;margin-top:6px;background:light-dark(#f0f4f2,#14261f)}.tr i{background:var(--bar)}.tr i+i{opacity:.45}.tr.r i{background:var(--coral)}
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:20px}
+.flow li{position:relative;border:2px solid var(--ink);border-radius:12px;padding:16px}.flow li b{display:block;line-height:1.25}.flow li span{font-size:15px;color:var(--soft);line-height:1.35;display:block;margin-top:4px}
+.flow li+li::before{content:"";position:absolute;right:calc(100% + 2px);top:50%;width:30px;border-top:2px solid var(--ink)}
+.flow li+li::after{content:"";position:absolute;right:calc(100% + 5px);top:calc(50% - 4px);width:8px;height:8px;border:solid var(--ink);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.flow li:last-child{background:var(--pale)}
+.sup{margin-top:16px;border:2px dashed var(--coral);border-radius:12px;padding:12px 16px;font-size:16px}
+.gap{margin-top:52px}
+@media(max-width:700px){.case{grid-template-columns:1fr}.flow{grid-template-columns:1fr;gap:24px}.flow li+li::before{right:auto;left:28px;top:-26px;width:0;height:24px;border-top:0;border-left:2px solid}.flow li+li::after{right:auto;left:24px;top:-13px;transform:rotate(135deg)}.figs div{padding-right:6px}.figs dd{font-size:13px}.figs div+div{padding-left:8px}}
+</style>
+<section class="band" id="robots"><div class="in">
+<span class="tag">En uso diario</span>
+<div class="case"><h2>Robots que siguen expedientes de pago</h2><p class="soft">Una persona revisaba los expedientes a mano cuando podía, y a veces no llegaba. Hoy la dirección recibe el estado de cada uno por mail, a la mañana y a la tarde.</p></div>
+<dl class="figs"><div><dt>~40</dt><dd>expedientes en seguimiento a la vez</dd></div><div><dt>4 al día</dt><dd>revisiones, contra una antes, que no siempre se hacía</dd></div><div><dt>~95%</dt><dd>de autonomía</dd></div></dl>
+<h3>Horas de trabajo por semana</h3>
+<div class="bars">
+<div><p><span>Antes: una revisión diaria, a mano</span><b>2,5 a 3,3 h</b></p><div class="tr"><i style="width:18.8%"></i><i style="width:6.2%"></i></div></div>
+<div><p><span>Las cuatro revisiones de hoy, si fueran a mano</span><b>10 a 13 h</b></p><div class="tr"><i style="width:75.2%"></i><i style="width:22.6%"></i></div></div>
+<div><p><span>Las cuatro revisiones, con robots</span><b>1 h de máquina</b></p><div class="tr r"><i style="width:7.5%"></i></div></div></div>
+<small class="soft">Estimado sobre 30 a 40 minutos por revisión manual y unos 12 minutos diarios de robot, en 5 días hábiles. El tramo claro es el rango. Ahorro real: 2,5 a 3,3 horas por semana.</small>
+<h3 class="gap">Cómo funciona</h3>
+<ol class="flow"><li><b>Orden en la nube</b><span>Una planilla avisa que toca actualizar</span></li><li><b>Robots</b><span>Leen el historial de cada expediente</span></li><li><b>Tableros</b><span>Guardan en qué paso está cada uno</span></li><li><b>Reporte por mail</b><span>Más un tablero compartido para otras áreas</span></li></ol>
+<p class="sup"><b>Centro de supervisión:</b> muestra a distancia si cada robot está activo. Una persona lo verifica al menos una vez por día.</p>
+</div></section>
+
+<style>
+.app{background:var(--pale)}.app .tag{background:var(--bg)}
+.demo{display:grid;grid-template-columns:270px 1fr;gap:56px;margin-top:40px;align-items:center}
+.phone{background:#10211d;border-radius:38px;padding:11px;box-shadow:14px 14px 0 light-dark(#b9d58a,#0a1512)}
+.scr{background:#fff;color:#10211d;border-radius:28px;padding:20px 16px;display:grid;gap:10px;font-size:15px}.scr b{font-size:19px}
+.op{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:center;border:1.5px solid #cfdad6;border-radius:12px;padding:10px}.op svg{width:30px;fill:none;stroke:#00463c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.op.on{background:#e6f5c8;border-color:#00463c;font-weight:700}
+.ph{height:92px;border-radius:12px;background:#dbe5e1;position:relative;overflow:hidden}.ph svg{width:100%;height:100%;display:block}.send{background:#00463c;color:#fff;text-align:center;border-radius:12px;padding:12px;font-weight:700}
+figcaption{font-size:14px;color:var(--soft);margin-top:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}.tabs button{font:500 16px "Inter Tight",system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lane{display:grid;grid-template-columns:112px 1fr;align-items:center;border-top:1px solid light-dark(#b7cb90,#35584a);min-height:54px;font-size:15px;font-weight:500}.lane div{display:grid;grid-template-columns:repeat(6,1fr)}
+.dot{width:34px;height:34px;border-radius:50%;background:var(--bar);color:light-dark(#fff,#0c1a17);display:grid;place-items:center;font-weight:700}.lane.f .dot{background:var(--coral);color:#10211d}.lane em{grid-column:1/-1;font-style:normal;color:var(--soft);font-weight:400}
+#steps{padding-left:24px;margin-top:16px;font-size:16px;min-height:150px}
+@media(max-width:860px){.demo{grid-template-columns:1fr;gap:40px}.demo figure{width:270px;margin:auto}.lane{grid-template-columns:100px 1fr}#steps{min-height:190px}}
+@media(max-width:400px){.dot{width:29px;height:29px;font-size:14px}}
+</style>
+<section class="band app" id="app"><div class="in">
+<span class="tag">En prueba en una sede, con 4 usuarios</span>
+<div class="case"><h2>Una app para controlar el contrato de limpieza</h2><p class="soft">Los pedidos llegaban por teléfono o mensaje y nadie podía probar si la empresa cumplía. Traduje el contrato a reglas: cada pedido tiene foto, hora y plazo.</p></div>
+<div class="demo">
+<figure><div class="phone" role="img" aria-label="Pantalla para pedir una limpieza: derrame, baño sucio o falta de insumos, con foto"><div class="scr"><b>¿Qué pasa?</b>
+<div class="op on"><svg viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11Z"/></svg>Derrame</div>
+<div class="op"><svg viewBox="0 0 24 24"><path d="M6 3v8M3 11h18c0 4-3 6-6 6H9c-3 0-6-2-6-6ZM9 17v4h6v-4"/></svg>Baño sucio</div>
+<div class="op"><svg viewBox="0 0 24 24"><path d="M8 9h8v12H8ZM10 9V5h4v4M14 5h4"/></svg>Falta de insumos</div>
+<div class="ph"><svg viewBox="0 0 220 92" preserveAspectRatio="xMidYMid slice"><path d="M0 50H220V92H0Z" fill="#b9c8c2"/><path d="M60 50 30 92M110 50V92M160 50 190 92" stroke="#a3b5ae" stroke-width="2"/><path d="M62 72c6-12 34-6 48-10s42 0 44 9-22 9-40 11-56 2-52-10Z" fill="#6fa9c4"/><path d="M84 70c8-4 18-3 24-4" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+<div class="send">Pedir limpieza</div></div></div><figcaption>Pantalla ilustrativa, con datos genéricos</figcaption></figure>
+<div><h3>Probalo: ¿quién interviene en cada caso?</h3>
+<div class="tabs" id="tabs"></div><div id="lanes"></div><ol id="steps" aria-live="polite"></ol></div>
+</div>
+<dl class="figs" style="margin-bottom:0"><div><dt>1 sede</dt><dd>de prueba, antes de llevarla a otros establecimientos</dd></div><div><dt>5 roles</dt><dd>cada uno ve solo lo que necesita</dd></div><div><dt>5 tipos</dt><dd>de pedido habilitados en la prueba</dd></div></dl>
+</div></section>
+
+<style>
+.dec{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:36px}.dec svg{width:100%;height:110px;display:block;margin-bottom:16px}.dec p{margin-top:8px;color:var(--soft)}
+.dec g{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.dec .c{stroke:var(--coral)}
+@media(max-width:700px){.dec{grid-template-columns:1fr}}
+</style>
+<section class="band" id="metodo"><div class="in"><h2>Tres decisiones que muestran cómo trabajo</h2>
+<div class="dec">
+<div><svg viewBox="0 0 240 110" aria-hidden="true"><g><path d="M20 10H74L90 26V100H20ZM34 40H74M34 56H74M34 72H60M104 55H136"/><rect x="150" y="24" width="72" height="62" rx="10"/><path class="c" d="M168 55l12 12 24-26"/></g></svg><h3>El contrato manda</h3><p>Si una propuesta interna y el pliego decían cosas distintas, valía el pliego. Un plazo que el contrato no respalda no se puede reclamar.</p></div>
+<div><svg viewBox="0 0 240 110" aria-hidden="true"><g><circle cx="36" cy="55" r="18"/><circle cx="204" cy="55" r="18"/><path d="M54 55H186"/><circle class="c" cx="120" cy="55" r="18" stroke-dasharray="5 8" style="fill:var(--bg)"/><path class="c" d="M108 43l24 24M132 43l-24 24"/></g></svg><h3>Sacar también es diseñar</h3><p>Eliminé el estado "en curso" de la app: sumaba un paso al personal de limpieza y no aportaba control.</p></div>
+<div><svg viewBox="0 0 240 110" aria-hidden="true"><g><rect x="18" y="40" width="46" height="32" rx="7"/><rect x="82" y="40" width="46" height="32" rx="7"/><rect x="146" y="40" width="46" height="32" rx="7"/><path d="M64 56H82M128 56H146M192 56H224M214 47l10 9-10 9"/><path class="c" d="M73 22V90M137 22V90"/></g></svg><h3>Diseñar para los límites</h3><p>Cuando creció el volumen, la corrida de los robots se cortaba. La rediseñé por tandas: guarda el progreso y sigue desde ahí.</p></div>
+</div></div></section>
+
+<style>
+.me{background:var(--green);color:#fff}.me .case{align-items:start}.me p+p{margin-top:14px}.me ul{list-style:none;padding:0}.me li{padding:12px 0;border-top:1px solid #3b7268;display:grid;grid-template-columns:110px 1fr;gap:12px}.me li b{color:var(--lime)}.con{margin-top:48px;padding-top:28px;border-top:2px solid var(--lime)}.con a{display:inline-block;margin-top:8px;color:var(--lime);font-size:clamp(28px,4.4vw,46px);font-weight:700;line-height:1.2;text-underline-offset:6px;text-decoration-thickness:2px}.me small{display:block;margin-top:40px;color:#d8e8e2}
+</style>
+<footer class="band me"><div class="in"><div class="case">
+<div><h2>Entre la necesidad y la solución</h2><p style="margin-top:20px">No soy programador: defino qué tiene que hacer el sistema, lo construyo con inteligencia artificial, lo reviso y lo pruebo con quienes lo usan.</p><p>Antes tuve un negocio propio durante más de diez años, y estudio Psicología.</p></div>
+<ul><li><b>Análisis</b><span>Relevamiento, reglas de negocio, roles, flujos y casos de uso</span></li><li><b>Producto</b><span>Priorización de backlog, pilotos y mejora continua</span></li><li><b>Plataforma</b><span>Google Apps Script, Sheets y Drive, GitHub, IA</span></li></ul></div>
+<div class="con" id="contacto"><h3>Hablemos</h3><a href="tel:+541134982678">+54 11 3498-2678</a><br><a href="https://www.linkedin.com/in/gaston-hernandez/" target="_blank" rel="noopener">LinkedIn</a></div>
+<small>Los casos usan nombres, lugares y datos genéricos para resguardar la información del organismo.</small>
+</div></footer>
+
+<script>{
+const L=['Solicitante','Empresa','Sistema','Fiscalización'];
+const S=[['Todo sale bien',[[0,'Pide la limpieza con una foto.'],[1,'Limpia y cierra con otra foto.'],[0,'Aprueba el cierre.'],[2,'Deja el pedido cerrado y registrado.']]],
+['Rechazan el cierre',[[0,'Pide la limpieza con una foto.'],[1,'Limpia y cierra con otra foto.'],[0,'Rechaza el cierre.'],[2,'Reabre el pedido; el reloj sigue corriendo.'],[3,'Revisa el desvío.'],[1,'Vuelve a limpiar y cierra.']]],
+['Vence el plazo',[[0,'Pide la limpieza con una foto.'],[2,'El plazo vence sin cierre: registra el incumplimiento.'],[2,'Genera la orden de servicio en PDF y la manda por mail.'],[1,'Responde la orden de servicio.'],[3,'Convalida o desestima el incumplimiento.']]]];
+const $=i=>document.getElementById(i);
+const show=n=>{const s=S[n][1];
+$('tabs').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
+$('lanes').innerHTML=L.map((l,r)=>{const d=s.map((x,i)=>x[0]===r?`<span class="dot" style="grid-column:${i+1};grid-row:1">${i+1}</span>`:'').join('');return `<div class="lane${r===3?' f':''}">${l}<div>${d||'<em>No interviene</em>'}</div></div>`}).join('');
+$('steps').innerHTML=s.map(x=>`<li><b>${L[x[0]]}:</b> ${x[1]}</li>`).join('')};
+$('tabs').innerHTML=S.map((s,i)=>`<button type="button" id="t${i}">${s[0]}</button>`).join('');
+S.forEach((s,i)=>$('t'+i).addEventListener('click',()=>show(i)));show(0);
+}</script></body></html>
